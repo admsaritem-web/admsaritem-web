@@ -1,16 +1,39 @@
-## Hi there 👋
+### Jurnal 20 Desember 2026 — Minggu pertama
 
-<!--
-**admsaritem-web/admsaritem-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mulai mencatat progress airdrop & testnet gratis.
+Semua pakai wallet burner kosong.
+Poin/XP belum tentu bernilai atau jadi airdrop.
 
-Here are some ideas to get you started:
+**dFusion AI**
+- 1.800 poin dari tugas gratis awal.
+- Digital Persona selesai, tapi poinnya terkunci sampai verifikasi wajah.
+- Upload dokumen masih dijeda dari pihak dFusion.
+- Kode referral saya: sohw6ke1
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Polyester Testnet**
+- Paper Assets harian berhasil diklaim (aset kertas, tidak bernilai).
+- Tes spot gratis selesai.
+- Verifikasi Discord berhasil; verifikasi X masih gagal dibaca sistem.
+- Belum ada program airdrop/poin resmi.
+
+**Orbinum Season 1**
+- Akun RoosterWars, Level 1 Observer.
+- Discord dan X terverifikasi (2/3); tautan Telegram masih tertunda.
+- ORB Credits masih 0, quest masih terkunci.
+- Kode referral saya: ORB-CPBEBX
+
+**Asentum Testnet**
+- 159 XP, rank #105.490, streak 2 hari.
+- Semua quest harian hari ini selesai, termasuk AnotherShooter.
+- Saldo sekitar 6,89 test ASE.
+- Kode referral saya: 6GCUKTUK
+
+**X @roosterwarsnft**
+- Posting jurnal progress 3x sehari terjadwal.
+- Bio diperbarui: jurnal progress, bukan janji cuan.
+
+**Pelajaran keamanan minggu ini**
+- Selalu wallet burner terpisah, jangan wallet utama.
+- Jangan deposit aset asli demi poin yang belum jelas.
+- Hanya klik tautan dari situs/akun resmi proyek.
+- Seed phrase, PIN, dan password tidak pernah dibagikan ke siapa pun.
