@@ -37,3 +37,22 @@ Poin/XP belum tentu bernilai atau jadi airdrop.
 - Jangan deposit aset asli demi poin yang belum jelas.
 - Hanya klik tautan dari situs/akun resmi proyek.
 - Seed phrase, PIN, dan password tidak pernah dibagikan ke siapa pun.
+
+---
+
+### Journal 27 December 2026
+
+Figures checked on 26 December 2026:
+
+**dFusion**
+- 18,600 points.
+
+**Polyester**
+- Paper equity: $6,788.15. These are paper assets, not real funds.
+
+**Asentum**
+- 1,379.9 XP, with an 8-day streak.
+
+This week taught me that specific feedback is far more useful than vague reports: naming the exact step, what happened and what I expected makes a problem easier to understand and fix. I also learnt to stop forcing a task that is stuck. Pausing, recording the blocker clearly and moving on protects time better than repeating the same failed step.
+
+Points and XP are only records of activity; there is no promise that they will become a reward.
